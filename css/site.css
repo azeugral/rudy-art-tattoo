@@ -137,6 +137,7 @@ footer img{width:180px;height:180px;margin-bottom:10px}
 }
 @media (max-width:420px){
   .duas{grid-template-columns:1fr}
+  .luz-bts .bt{white-space:nowrap;font-size:11px;letter-spacing:.02em;padding:0 10px}
   .hero .acoes{display:grid;grid-template-columns:1fr 1fr;width:100%}
   .hero .acoes .bt{padding:0 8px;font-size:12px}
 }
