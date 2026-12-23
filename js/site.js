@@ -11,16 +11,15 @@
   }), { rootMargin: '0px 0px -6% 0px' });
   $$('.sobe').forEach(el => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('fora'); io.observe(el); } });
 
-  // celular em pé: um braço grande por vez (revezar)
-  const retrato = matchMedia('(max-width:700px) and (orientation:portrait)'), bracos = ['.meio', '.dir', '.esq'].map(c => $('.braco' + c));
-  let vez = 0;
-  bracos[0].classList.add('ativo');
+  // hero: os dois quadros trocam de trabalho, um de cada vez
+  const quadros = $$('.troca'), calmo = matchMedia('(prefers-reduced-motion:reduce)');
+  let turno = 0;
   setInterval(() => {
-    if (!retrato.matches || matchMedia('(prefers-reduced-motion:reduce)').matches || document.hidden || scrollY > innerHeight) return;
-    bracos[vez].classList.remove('ativo');
-    vez = (vez + 1) % bracos.length;
-    bracos[vez].classList.add('ativo');
-  }, 3800);
+    if (calmo.matches || document.hidden || scrollY > innerHeight) return;
+    const fotos = $$('img', quadros[turno++ % quadros.length]), i = fotos.findIndex(f => f.classList.contains('on'));
+    fotos[i].classList.remove('on');
+    fotos[(i + 1) % fotos.length].classList.add('on');
+  }, 2800);
 
   const obras = $$('.obra'), mais = $('#mais');
   let filtro = 'todos', limite = 24;
