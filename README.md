@@ -6,6 +6,6 @@ Gerado por `../tools/` (hero.py, vetor.py, obras.py, extras.py, monta.py, ajuste
 - Endereço: Av. João Jaime F. Gomes, 630, 3º andar (da bio) e o ponto no mapa.
 - Se ainda atende em Tianguá (há destaque).
 - Horários e dias.
-- Uso da placa da parede como logo (vetorizada de um reel).
+- Logo: usada a versão oficial enviada por ele.
 - Autorização das fotos, inclusive a foto de praia do casal.
 - Textos de cuidados (tirados do carrossel dele).
